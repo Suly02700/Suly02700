@@ -49,29 +49,19 @@ Je suis passionné par la technologie et l'informatique. J'aime résoudre des pr
 
 ## 📂 Projets Récents
 
-📌 **[KeePass Database + Server](#)** : Stockage sécurisé des identifiants en entreprise  
-📌 **[Multibooting avec PXE/WDS](#)** : Installation d'OS via le réseau  
-📌 **[Serveur Minecraft Homemade](#)** : Gestion complète d'un serveur privé  
+📌 **[KeePass Database + Server]** : Stockage sécurisé des identifiants
+📌 **[Multibooting avec PXE/WDS]** : Installation d'OS via le réseau  
+📌 **[Serveur Minecraft Homemade]** : Gestion complète d'un serveur privé  
 
 ---
 
 ## 📡 Me Contacter
 
 💬 **Discord :** [Suly](https://discord.com/users/1017441995196739685)  
-🌐 **Portfolio :** [Bientôt disponible 🚧]  
+🌐 **Portfolio :** [en cours]  
 🖥️ **Guns.lol :** [guns.lol/suly](https://guns.lol/suly)  
 
 ---
 
-### 🔥 Stats GitHub
-
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=SulyDev&show_icons=true&theme=radical" />
-    <br>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=SulyDev&theme=radical" />
-</p>
-
----
-
-🚀 **Empire demain, aujourd'hui je construis**  
+🚀 **Empire demain, aujourd'hui je construis** 
 💡 **Le futur appartient à ceux qui prennent des risques.**
