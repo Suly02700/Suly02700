@@ -50,7 +50,9 @@ Je suis passionné par la technologie et l'informatique. J'aime résoudre des pr
 ## 📂 Projets Récents
 
 📌 **[KeePass Database + Server]** : Stockage sécurisé des identifiants
+
 📌 **[Multibooting avec PXE/WDS]** : Installation d'OS via le réseau  
+
 📌 **[Serveur Minecraft Homemade]** : Gestion complète d'un serveur privé  
 
 ---
